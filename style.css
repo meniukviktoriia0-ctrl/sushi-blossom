@@ -1,0 +1,98 @@
+.siteheader{
+    margin:0 ;
+    padding:10px;
+
+position: sticky;
+top:0;
+z-index: 100;
+
+
+
+background: #FF9EB1;
+
+
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s;
+    font-weight: 500;
+    font-size:30px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+}
+
+.menu {
+    display: flex;
+justify-content:center;
+}
+
+.hero {
+    background-color:#FFBFC0;
+    text-align:center;
+     margin:0 ;
+     padding:30px;
+
+
+
+
+}
+
+.btn45{
+    color:#ffc8e1;
+    border-radius:20px;
+    height:37px;
+    background-color:#ff6996;
+    text-align:center;
+    display:inline-flex;
+    justify-content:center ;
+    align-items:center
+    transition: 0.5s;
+}
+
+.btn45:hover{
+background-color: #ffc4c5;
+transform:scale(1.05);
+}
+
+footer {
+    background-color: rgb(255, 158, 174);
+    text-align:center;
+    padding:20px;
+}
+
+.gridcontainer {
+    display:grid;
+    grid-template-columns:repeat(2, 1fr) ;
+    gap:20px;
+
+}
+
+.gridcontainer img {
+    width:100%;
+    aspect-ratio:4/3 ;
+    object-fit:cover ;
+    display: block;
+}
+
+@media (max-width:600px) {
+nav ul{
+    gap:15px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+nav a{
+font-size:18px;
+}
+.gridcontainer{
+grid-template-columns:1fr;
+gap:15px;
+}
+}
